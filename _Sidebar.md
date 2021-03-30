@@ -1,0 +1,5 @@
+* [Home](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki)
+* [1. Overview](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/1.-Overview)
+  - [1.1 Aim](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/1.-Overview#11-aim)
+  - [1.2 Time plan](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/1.-Overview#12-time-plan)
+  - [1.3 Data](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/1.-Overview#13-data)
