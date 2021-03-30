@@ -12,7 +12,7 @@
   - [2.6 Differential Expression](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#26-differential-expression)
   - [2.7 Differential Expression](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#27-differential-expression)
   - [2.8 Analysis lnc-RNAs](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#28-analysis-lnc-rnas)
-  - [2.9 Visulize ChIP-seq data](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#29-visualize-chip-seq-data)
+  - [2.9 Visualize ChIP-seq data](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#29-visualize-chip-seq-data)
   - [2.10 Ingenuity Pathway Analysis](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#210-ingenuity-pathway-analysis)
 * [3. Results](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/3.-Results)
 * [4. Discussion](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/4.-Discussion)
