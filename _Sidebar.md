@@ -17,6 +17,7 @@
   - [2.10 Visualize ChIP-seq data](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#210-visualize-chip-seq-data)
   - [2.11 Ingenuity Pathway Analysis](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#211-ingenuity-pathway-analysis)
 * [3. Results](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/3.-Results)
+  - [3.1 Quality Control](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/3.-Results#31-quality-control--preprocessing)
 * [4. Discussion](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/4.-Discussion)
 * [5. Daily Work Log](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/5.-Daliy-Work-Log)
 * [6. Lab Manual Q&A](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/6.-Lab-Manual-Q&A)
