@@ -3,6 +3,7 @@
   - [1.1 Aim](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/1.-Overview#11-aim)
   - [1.2 Time plan](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/1.-Overview#12-time-plan)
   - [1.3 Data](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/1.-Overview#13-data)
+  - [1.4 Workflow](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/1.-Overview#14-workflow)
 * [2. Method](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method)
   - [2.1 Quality Control & Preprocessing](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#21-quality-control--preprocessing)
   - [2.2 Genome Assembly](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#22-genome-assembly)
