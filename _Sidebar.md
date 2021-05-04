@@ -11,7 +11,7 @@
   - [2.4 Transcriptome Assembly](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#24-transcriptome-assembly)
   - [2.5 Genome Annotation](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#25-genome-annotation)
   - [2.6 Calculate heterozygosity of genome](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#26-calculate-heterozygosity-of-genome)
-  - [2.7 Differential Expression](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#27-differential-expression)
+  - [2.7 RNA Mapping](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#27-rna-mapping)
   - [2.8 Differential Expression](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#28-differential-expression)
   - [2.9 Analysis lnc-RNAs](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#29-analysis-lnc-rnas)
   - [2.10 Visualize ChIP-seq data](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/2.-Method#210-visualize-chip-seq-data)
