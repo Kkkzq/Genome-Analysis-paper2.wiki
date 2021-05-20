@@ -21,6 +21,7 @@
   - [3.2 Genome Assembly](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/3.-Results#32-genome-assembly)
   - [3.4 Genome Annotation](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/3.-Results#34-genome-annotation)
   - [3.6 RNA mapping](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/3.-Results#36-rna-mapping)
+  - [3.7 Differential analysis](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/3.-Results#37-differential-expression)
 * [4. Discussion](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/4.-Discussion)
 * [5. Daily Work Log](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/5.-Daliy-Work-Log)
 * [6. Lab Manual Q&A](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/6.-Lab-Manual-Q&A)
